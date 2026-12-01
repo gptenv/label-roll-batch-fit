@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "roll_length_mm": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 10000000
+    },
+    "leader_mm": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000000
+    },
+    "pitch_mm": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 1000000
+    },
+    "rolls": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000
+    },
+    "designs": {
+      "maxItems": 250,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "labels": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000000
+          },
+          "setup_labels": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000
+          }
+        },
+        "required": [
+          "id",
+          "labels",
+          "setup_labels"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "roll_length_mm",
+    "leader_mm",
+    "pitch_mm",
+    "rolls",
+    "designs"
+  ],
+  "additionalProperties": false
+}

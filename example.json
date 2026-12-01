@@ -1,0 +1,26 @@
+{
+  "request": {
+    "roll_length_mm": 1000,
+    "leader_mm": 20,
+    "pitch_mm": 50,
+    "rolls": 2,
+    "designs": [
+      {
+        "id": "a",
+        "labels": 25,
+        "setup_labels": 1
+      },
+      {
+        "id": "b",
+        "labels": 11,
+        "setup_labels": 2
+      }
+    ]
+  },
+  "result": {
+    "capacity_per_roll": 19,
+    "slots_needed": 39,
+    "minimum_rolls": 3,
+    "additional_rolls": 1
+  }
+}
